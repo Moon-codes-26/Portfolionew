@@ -1,0 +1,594 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Moon | Creative Developer Portfolio</title>
+
+    <meta name="description"
+        content="Explore my interactive Minecraft-inspired portfolio.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- SCROLL PROGRESS -->
+    <div id="progressBar"></div>
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+
+        <a href="#home" class="logo">
+            MOON<span>.</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#journey">Journey</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="soundToggle" class="sound-button">
+            ♫ <span>Sound off</span>
+        </button>
+
+        <button id="menuToggle" class="menu-toggle">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section id="home" class="hero section">
+
+            <!-- THREE.JS WORLD -->
+            <div id="world"></div>
+
+            <!-- HERO CONTENT -->
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ✦ WELCOME TO MY LITTLE WORLD
+                </p>
+
+                <h1>
+                    Hey, I'm <span>Moon.</span>
+                </h1>
+
+                <h2>
+                    Building ideas, one block at a time.
+                </h2>
+
+                <p class="hero-description">
+                    Computer Engineering Student |
+                    AI & ML Enthusiast |
+                    Creative Developer
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="primary-btn">
+                        Explore my world ↗
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Discover me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- TREE INTERACTION -->
+            <button id="worldTip" class="world-tip">
+                ✿ Click the Sakura tree
+            </button>
+
+            <div id="toast" class="toast"></div>
+
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
+
+            <div class="hero-coordinates">
+                WORLD 001 / SAKURA BIOME
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">01 / CHARACTER PROFILE</p>
+
+                <h2>
+                    The player behind <span>the screen.</span>
+                </h2>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-visual">
+                    <div class="character-card">
+
+                        <div class="character-icon">✿</div>
+
+                        <p>PLAYER PROFILE</p>
+
+                        <h3>MOON</h3>
+
+                        <span>CLASS: AI DEVELOPER</span>
+
+                        <span>WORLD: EARTH</span>
+
+                        <span>STATUS: CREATING...</span>
+
+                    </div>
+                </div>
+
+                <div class="about-text">
+
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+                    <h3>
+                        Curious mind.
+                        Creative soul.
+                        Builder of things.
+                    </h3>
+
+                    <p>
+                        I'm a Computer Engineering student specializing
+                        in Artificial Intelligence and Machine Learning.
+                        I love exploring technology, developing creative
+                        solutions and turning random ideas into real projects.
+                    </p>
+
+                    <p>
+                        From AI-powered applications to interactive
+                        websites, I'm constantly learning, experimenting
+                        and building my own little universe.
+                    </p>
+
+                    <div class="stats">
+
+                        <div>
+                            <h3>AI</h3>
+                            <p>My playground</p>
+                        </div>
+
+                        <div>
+                            <h3>∞</h3>
+                            <p>Ideas to build</p>
+                        </div>
+
+                        <div>
+                            <h3>01</h3>
+                            <p>Unique journey</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">02 / INVENTORY</p>
+
+                <h2>
+                    My skill <span>inventory.</span>
+                </h2>
+
+                <p>
+                    Click an item to discover what I can do.
+                </p>
+
+            </div>
+
+            <div class="inventory-container">
+
+                <div class="inventory-grid" id="inventory">
+
+                    <button class="item"
+                        data-name="Python"
+                        data-desc="Programming, automation, data analysis and machine learning.">
+                        🐍
+                        <span>Python</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="Machine Learning"
+                        data-desc="Building predictive models using Scikit-learn and data processing tools.">
+                        🧠
+                        <span>Machine Learning</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="Generative AI"
+                        data-desc="Exploring LLMs, prompt engineering, embeddings and RAG applications.">
+                        ✨
+                        <span>Generative AI</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="HTML & CSS"
+                        data-desc="Creating responsive websites and modern user interfaces.">
+                        🎨
+                        <span>HTML & CSS</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="JavaScript"
+                        data-desc="Adding dynamic behaviour and interactivity to websites.">
+                        ⚡
+                        <span>JavaScript</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="React"
+                        data-desc="Building component-based user interfaces.">
+                        ⚛️
+                        <span>React</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="Computer Vision"
+                        data-desc="Working with OpenCV, image processing and visual AI applications.">
+                        👁️
+                        <span>Computer Vision</span>
+                    </button>
+
+                    <button class="item"
+                        data-name="UI/UX Design"
+                        data-desc="Designing user experiences and interfaces using Figma.">
+                        🪄
+                        <span>UI/UX</span>
+                    </button>
+
+                </div>
+
+                <div id="itemDescription" class="item-description">
+
+                    <span>SELECT AN ITEM ✦</span>
+
+                    <p>
+                        Your selected skill description will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">03 / BUILT WORLDS</p>
+
+                <h2>
+                    Things I've <span>created.</span>
+                </h2>
+
+                <p>
+                    Every project is another world I've explored.
+                </p>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <div class="project-image project-one">
+                        <span>01</span>
+                        <div>🤖</div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <p>GENERATIVE AI</p>
+
+                        <h3>RAG Note Analysis Bot</h3>
+
+                        <p>
+                            An AI-powered application that analyses
+                            notes and answers questions using
+                            document retrieval.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Ollama</span>
+                            <span>RAG</span>
+                        </div>
+
+                        <a href="#" target="_blank">
+                            Explore project ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image project-two">
+                        <span>02</span>
+                        <div>♟️</div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <p>COMPUTER VISION</p>
+
+                        <h3>VisionChess</h3>
+
+                        <p>
+                            A computer vision-based chess application
+                            using hand tracking and interactive gameplay.
+                        </p>
+
+                        <div class="tags">
+                            <span>OpenCV</span>
+                            <span>MediaPipe</span>
+                            <span>Python</span>
+                        </div>
+
+                        <a href="#" target="_blank">
+                            Explore project ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image project-three">
+                        <span>03</span>
+                        <div>📚</div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <p>ARTIFICIAL INTELLIGENCE</p>
+
+                        <h3>AI Study Notes Generator</h3>
+
+                        <p>
+                            A tool designed to transform learning
+                            materials into structured study notes.
+                        </p>
+
+                        <div class="tags">
+                            <span>AI</span>
+                            <span>Python</span>
+                            <span>Web</span>
+                        </div>
+
+                        <a href="#" target="_blank">
+                            Explore project ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image project-four">
+                        <span>04</span>
+                        <div>🌱</div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <p>WEB DEVELOPMENT</p>
+
+                        <h3>HopeConnect</h3>
+
+                        <p>
+                            A donation platform connecting contributors,
+                            volunteers and NGOs.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="#" target="_blank">
+                            Explore project ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOURNEY SECTION -->
+        <section id="journey" class="section journey-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">04 / WORLD PROGRESSION</p>
+
+                <h2>
+                    My <span>journey.</span>
+                </h2>
+
+                <p>
+                    Every level teaches me something new.
+                </p>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="checkpoint">
+
+                    <span class="checkpoint-number">LEVEL 01</span>
+
+                    <h3>The Beginning</h3>
+
+                    <p>
+                        Started my Computer Engineering journey
+                        and explored programming fundamentals.
+                    </p>
+
+                </div>
+
+                <div class="checkpoint">
+
+                    <span class="checkpoint-number">LEVEL 02</span>
+
+                    <h3>Exploring AI</h3>
+
+                    <p>
+                        Started learning Machine Learning,
+                        Deep Learning and Artificial Intelligence.
+                    </p>
+
+                </div>
+
+                <div class="checkpoint">
+
+                    <span class="checkpoint-number">LEVEL 03</span>
+
+                    <h3>Building Things</h3>
+
+                    <p>
+                        Worked on AI projects, web applications
+                        and creative technical experiments.
+                    </p>
+
+                </div>
+
+                <div class="checkpoint">
+
+                    <span class="checkpoint-number">LEVEL 04</span>
+
+                    <h3>What's Next?</h3>
+
+                    <p>
+                        Exploring Generative AI, advanced development
+                        and new possibilities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+
+            <div class="contact-content">
+
+                <p class="eyebrow">05 / END OF THIS WORLD</p>
+
+                <h2>
+                    Let's build something
+                    <span>extraordinary.</span>
+                </h2>
+
+                <p>
+                    Have an idea, collaboration or opportunity?
+                    My inbox is always open.
+                </p>
+
+                <a href="mailto:your-email@example.com"
+                    class="primary-btn">
+                    Let's connect ↗
+                </a>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/yourusername"
+                        target="_blank">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://linkedin.com/in/yourusername"
+                        target="_blank">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="mailto:your-email@example.com">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            MADE WITH ♡ AND A LITTLE BIT OF MAGIC.
+        </p>
+
+        <p>
+            © 2026 MOON. ALL RIGHTS RESERVED.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
